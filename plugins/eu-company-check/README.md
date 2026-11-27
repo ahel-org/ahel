@@ -15,17 +15,17 @@ before the run. "No LEI" and "no sanctions match" cost nothing.
 **Claude Code**
 
 ```
-claude plugin marketplace add ahel-technologies/ahel
+claude plugin marketplace add ahel-org/ahel
 claude plugin install ahel@ahel
 claude plugin install eu-company-check@ahel
 ```
 
-(Inside a session: `/plugin marketplace add ahel-technologies/ahel`, then `/plugin install eu-company-check@ahel`.)
+(Inside a session: `/plugin marketplace add ahel-org/ahel`, then `/plugin install eu-company-check@ahel`.)
 
 **Codex**
 
 ```
-codex plugin marketplace add ahel-technologies/ahel
+codex plugin marketplace add ahel-org/ahel
 ```
 
 Then open `/plugins` in Codex and install **ahel** and **eu-company-check**.
@@ -33,7 +33,7 @@ Then open `/plugins` in Codex and install **ahel** and **eu-company-check**.
 **Any agent, with the [`skills`](https://skills.sh) CLI** (Claude Code, Codex, Cursor and others)
 
 ```
-npx skills add ahel-technologies/ahel --skill eu-company-check
+npx skills add ahel-org/ahel --skill eu-company-check
 ```
 
 Add `-a claude-code` (or `codex`, `cursor`) and `-y` to skip the questions. The skill lands in

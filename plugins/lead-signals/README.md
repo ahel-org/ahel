@@ -18,7 +18,7 @@ before the first run. An empty answer costs nothing (news is the one exception).
 **Any agent, with the [`skills`](https://skills.sh) CLI** (Claude Code, Codex, Cursor and others)
 
 ```
-npx skills add ahel-technologies/ahel --skill lead-signals
+npx skills add ahel-org/ahel --skill lead-signals
 ```
 
 Add `-a claude-code` (or `codex`, `cursor`) and `-y` to skip the questions. The skill lands in
@@ -27,7 +27,7 @@ Add `-a claude-code` (or `codex`, `cursor`) and `-y` to skip the questions. The 
 **Claude Code**
 
 ```
-claude plugin marketplace add ahel-technologies/ahel
+claude plugin marketplace add ahel-org/ahel
 claude plugin install ahel@ahel
 claude plugin install lead-signals@ahel
 ```
@@ -35,7 +35,7 @@ claude plugin install lead-signals@ahel
 **Codex**
 
 ```
-codex plugin marketplace add ahel-technologies/ahel
+codex plugin marketplace add ahel-org/ahel
 ```
 
 Then open `/plugins` in Codex and install **ahel** and **lead-signals**.

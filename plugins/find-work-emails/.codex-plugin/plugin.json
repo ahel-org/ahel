@@ -4,7 +4,7 @@
   "description": "Find and verify work emails for a list of people, as a CSV with status and total cost. Runs on Ahel, pay per result.",
   "author": { "name": "Ahel Technologies", "email": "support@ahel.ai", "url": "https://ahel.ai" },
   "homepage": "https://ahel.ai",
-  "repository": "https://github.com/ahel-technologies/ahel",
+  "repository": "https://github.com/ahel-org/ahel",
   "license": "MIT",
   "keywords": ["email", "email-finder", "email-verification", "leads", "outbound"],
   "skills": "./skills/",

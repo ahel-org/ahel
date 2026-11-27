@@ -8,7 +8,7 @@
       "source": "plugins/ahel",
       "description": "Company and people enrichment, SEO and SERP data, social media data, official EU business registers and more, through one MCP connection. Pay per call, price shown before each run.",
       "homepage": "https://ahel.ai",
-      "repository": "https://github.com/ahel-technologies/ahel",
+      "repository": "https://github.com/ahel-org/ahel",
       "category": "data",
       "keywords": ["mcp", "data", "enrichment", "email-finder", "seo", "serp", "social-media", "business-registers", "sanctions", "oauth"]
     }

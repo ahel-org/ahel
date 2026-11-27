@@ -12,17 +12,17 @@ before the run. Misses are usually free.
 **Claude Code**
 
 ```
-claude plugin marketplace add ahel-technologies/ahel
+claude plugin marketplace add ahel-org/ahel
 claude plugin install ahel@ahel
 claude plugin install find-work-emails@ahel
 ```
 
-(Inside a session: `/plugin marketplace add ahel-technologies/ahel`, then `/plugin install find-work-emails@ahel`.)
+(Inside a session: `/plugin marketplace add ahel-org/ahel`, then `/plugin install find-work-emails@ahel`.)
 
 **Codex**
 
 ```
-codex plugin marketplace add ahel-technologies/ahel
+codex plugin marketplace add ahel-org/ahel
 ```
 
 Then open `/plugins` in Codex and install **ahel** and **find-work-emails**.
@@ -30,7 +30,7 @@ Then open `/plugins` in Codex and install **ahel** and **find-work-emails**.
 **Any agent, with the [`skills`](https://skills.sh) CLI** (Claude Code, Codex, Cursor and others)
 
 ```
-npx skills add ahel-technologies/ahel --skill find-work-emails
+npx skills add ahel-org/ahel --skill find-work-emails
 ```
 
 Add `-a claude-code` (or `codex`, `cursor`) and `-y` to skip the questions. The skill lands in

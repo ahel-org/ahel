@@ -11,14 +11,14 @@ Website: https://ahel.ai · Catalog: https://ahel.ai/catalog · MCP address: `ht
 **Claude Code**
 
 ```
-/plugin marketplace add ahel-technologies/ahel
+/plugin marketplace add ahel-org/ahel
 /plugin install ahel@ahel
 ```
 
 **Codex**
 
 ```
-codex plugin marketplace add ahel-technologies/ahel
+codex plugin marketplace add ahel-org/ahel
 ```
 
 Then open `/plugins` in Codex and install **ahel**.
@@ -48,9 +48,9 @@ claude plugin install lead-signals@ahel
 With the [`skills`](https://skills.sh) CLI (Claude Code, Codex, Cursor and other agents; one line, no marketplace step):
 
 ```
-npx skills add ahel-technologies/ahel --skill find-work-emails
-npx skills add ahel-technologies/ahel --skill eu-company-check
-npx skills add ahel-technologies/ahel --skill lead-signals
+npx skills add ahel-org/ahel --skill find-work-emails
+npx skills add ahel-org/ahel --skill eu-company-check
+npx skills add ahel-org/ahel --skill lead-signals
 ```
 
 The CLI asks which agent to install to, or takes `-a claude-code`, `-a codex`, `-a cursor` and `-y` to skip the questions. Skills installed this way still need the Ahel connection: the `ahel` plugin, or the MCP address `https://mcp.ahel.ai` in the agent's MCP settings (https://ahel.ai/agents).
