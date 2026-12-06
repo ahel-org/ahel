@@ -1,7 +1,10 @@
 {
   "name": "ahel",
-  "version": "1.0.0",
-  "description": "Data and tools for your AI agent: company and people enrichment, SEO and SERP data, social media data, official EU business registers and more, from one catalog. Pay per call; each call's price is shown before it runs.",
+  "version": "1.0.1",
+  "description": "One link to the data your AI needs: companies, people, social, search, web and registers. Pay per result from a prepaid balance; the price is shown before anything runs.",
   "author": { "name": "Ahel Technologies", "url": "https://ahel.ai" },
-  "homepage": "https://ahel.ai"
+  "homepage": "https://ahel.ai",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ahel.ai/privacy"
 }
