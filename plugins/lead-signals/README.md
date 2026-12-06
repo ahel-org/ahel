@@ -10,7 +10,7 @@ Sources: TED (EU public tenders and awards), the official business registers of 
 Norway, Latvia, Ireland and France, and the OFAC SDN, OFAC Non-SDN and EU Financial Sanctions lists.
 Optional weekly company news and funding rounds. Job changes are not in it yet.
 
-Runs on [Ahel](https://ahel.ai): pay per result from a prepaid balance, no subscription, price shown
+Runs on [Ahel](https://ahel.ai): pay only for what it finds, from a prepaid balance, no subscription, price shown
 before the first run. An empty answer costs nothing (news is the one exception).
 
 ## Install

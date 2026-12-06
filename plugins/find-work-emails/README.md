@@ -4,7 +4,7 @@ A skill for Claude Code and Codex. Give it a list of people (name + company doma
 URL). It quotes the price, finds each work email, checks the mailbox, and writes a CSV with a status
 per row and the total cost.
 
-Runs on [Ahel](https://ahel.ai): pay per result from a prepaid balance, no subscription, price shown
+Runs on [Ahel](https://ahel.ai): pay only for what it finds, from a prepaid balance, no subscription, price shown
 before the run. Misses are usually free.
 
 ## Install

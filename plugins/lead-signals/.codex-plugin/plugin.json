@@ -1,7 +1,7 @@
 {
   "name": "lead-signals",
   "version": "1.0.0",
-  "description": "Watch companies, buyers and topics; once a day, report only new EU tenders, register changes and sanctions matches, with source URLs and run ids. Runs on Ahel, pay per result.",
+  "description": "Watch companies, buyers and topics; once a day, report only new EU tenders, register changes and sanctions matches, with source URLs and run ids. Runs on Ahel, pay only for what it finds.",
   "author": { "name": "Ahel Technologies", "email": "support@ahel.ai", "url": "https://ahel.ai" },
   "homepage": "https://ahel.ai",
   "repository": "https://github.com/ahel-org/ahel",

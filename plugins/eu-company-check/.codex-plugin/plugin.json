@@ -1,7 +1,7 @@
 {
   "name": "eu-company-check",
   "version": "1.0.0",
-  "description": "Check EU companies against the official register, LEI records and sanctions lists, as a sourced table with the total cost. Runs on Ahel, pay per result.",
+  "description": "Check EU companies against the official register, LEI records and sanctions lists, as a sourced table with the total cost. Runs on Ahel, pay only for what it finds.",
   "author": { "name": "Ahel Technologies", "email": "support@ahel.ai", "url": "https://ahel.ai" },
   "homepage": "https://ahel.ai",
   "repository": "https://github.com/ahel-org/ahel",

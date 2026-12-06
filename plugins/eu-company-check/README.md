@@ -7,7 +7,7 @@ and returns one table with a source and date on every fact.
 Covers the official registers of Estonia, Finland, Norway, Latvia, Ireland and France; LEIs from
 GLEIF; sanctions screening against OFAC SDN, OFAC Non-SDN and the EU Financial Sanctions File.
 
-Runs on [Ahel](https://ahel.ai): pay per result from a prepaid balance, no subscription, price shown
+Runs on [Ahel](https://ahel.ai): pay only for what it finds, from a prepaid balance, no subscription, price shown
 before the run. "No LEI" and "no sanctions match" cost nothing.
 
 ## Install
