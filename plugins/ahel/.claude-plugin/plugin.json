@@ -4,7 +4,12 @@
   "description": "One link to the data your AI needs: companies, people, social, search, web and registers. Pay per result from a prepaid balance; the price is shown before anything runs.",
   "author": { "name": "Ahel Technologies", "url": "https://ahel.ai" },
   "homepage": "https://ahel.ai",
+  "repository": "https://github.com/ahel-org/ahel",
   "license": "MIT",
+  "keywords": ["data", "enrichment", "companies", "people", "email", "social", "search", "registers"],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://ahel.ai/privacy"
+  "privacyPolicyUrl": "https://ahel.ai/privacy",
+  "termsOfServiceUrl": "https://ahel.ai/terms",
+  "supportUrl": "https://ahel.ai/contact",
+  "documentationUrl": "https://ahel.ai/agents"
 }
